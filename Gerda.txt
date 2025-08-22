@@ -1,0 +1,17 @@
+Admin Access Password
+The password for the "Admin Access" button is: ezee2024
+
+
+
+Based on the download section in your website, the files you upload should be named exactly as follows:
+
+Required File Names:
+eZee-Setup.exe - Main eZee software installation file
+eZee-2017-Upgrade.exe - Latest software upgrade package
+TaxTable-Latest.dat - Updated tax calculation tables
+TeamViewer.exe - Remote support software
+UltraViewer.exe - Alternative remote support tool
+Upload Location:
+Place all these files in the downloads/ folder in your project directory.
+
+The website's JavaScript is configured to look for these exact file names when users click the download buttons. If you use different names, the downloads won't work properly.

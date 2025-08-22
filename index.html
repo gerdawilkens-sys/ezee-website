@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eZee Business Management Software</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="logo.svg" alt="eZee Logo" class="logo">
+                <span class="logo-text">eZee</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#downloads" class="nav-link">Downloads</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">The no-nonsense software for small & medium enterprises</h1>
+                <p class="hero-subtitle">Don't think accounting, think <strong>eZee</strong></p>
+                <p class="hero-description">A perfect combination of easy to use accounting management with flexible, fast functionality for any type of small to medium sized businesses.</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('contact')">Free Demo</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('downloads')">Download Now</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="ezee-screenshot.jpg" alt="eZee Software Screenshot" class="screenshot">
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="section-title">What eZee Does</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-invoice"></i>
+                    </div>
+                    <h3>eZee Invoicing</h3>
+                    <p>At the click of a button convert your quotation into a professional looking invoice. Contains all relevant client information, goods and services, with customized invoice messages and banking details - all automated.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-quote-left"></i>
+                    </div>
+                    <h3>eZee Quotes</h3>
+                    <p>Create professional looking quotations with custom messages and your unique company logo. Client and stock information gets automatically pulled from your databases.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <h3>eZee Statements</h3>
+                    <p>Create detailed statements containing all business information per client or history statements with outstanding amounts in 30, 60, 90 & 120 days for specific clients or your entire database.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>eZee Payroll</h3>
+                    <p>Complete payroll functionality for small to medium enterprises. Automatically calculates UIF & PAYE. Supports monthly, fortnightly, weekly or hourly payments. Generate professional payslips and IRP5s.</p>
+                </div>
+            </div>
+
+            <div class="features-list">
+                <h3>Complete Business Management</h3>
+                <div class="features-columns">
+                    <div class="column">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Payroll</li>
+                            <li><i class="fas fa-check"></i> Expenses</li>
+                            <li><i class="fas fa-check"></i> Quotes</li>
+                            <li><i class="fas fa-check"></i> Point of Sale</li>
+                        </ul>
+                    </div>
+                    <div class="column">
+                        <ul>
+                            <li><i class="fas fa-check"></i> Invoices</li>
+                            <li><i class="fas fa-check"></i> Delivery Notes</li>
+                            <li><i class="fas fa-check"></i> Statements</li>
+                            <li><i class="fas fa-check"></i> Job Cards</li>
+                        </ul>
+                    </div>
+                    <div class="column">
+                        <ul>
+                            <li><i class="fas fa-check"></i> VAT & UIF</li>
+                            <li><i class="fas fa-check"></i> Purchase Orders</li>
+                            <li><i class="fas fa-check"></i> Stock Control</li>
+                            <li><i class="fas fa-check"></i> Reports</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reports-section">
+                <h3>Essential Reports</h3>
+                <div class="reports-grid">
+                    <div class="report-item">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Company Income</span>
+                    </div>
+                    <div class="report-item">
+                        <i class="fas fa-chart-pie"></i>
+                        <span>Company Expenses</span>
+                    </div>
+                    <div class="report-item">
+                        <i class="fas fa-dollar-sign"></i>
+                        <span>Company Profit</span>
+                    </div>
+                    <div class="report-item">
+                        <i class="fas fa-money-bill-wave"></i>
+                        <span>Staff Salaries</span>
+                    </div>
+                    <div class="report-item">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                        <span>VAT & UIF Reports</span>
+                    </div>
+                    <div class="report-item">
+                        <i class="fas fa-boxes"></i>
+                        <span>Complete Stock Lists</span>
+                    </div>
+                </div>
+                <p class="reports-note">and many more!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing</h2>
+            <div class="pricing-cards">
+                <div class="pricing-card">
+                    <h3>Business Management Software</h3>
+                    <div class="price">R4,975.00</div>
+                    <p class="price-note">Includes installation and software set-up</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Complete software installation</li>
+                        <li><i class="fas fa-check"></i> Professional setup</li>
+                        <li><i class="fas fa-check"></i> Initial training</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card featured">
+                    <div class="popular-badge">Most Popular</div>
+                    <h3>Annual License</h3>
+                    <div class="price">Contact Us</div>
+                    <p class="price-note">Comprehensive support package</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> 24 hour telephonic support</li>
+                        <li><i class="fas fa-check"></i> Product upgrades</li>
+                        <li><i class="fas fa-check"></i> TeamViewer sessions</li>
+                        <li><i class="fas fa-check"></i> Priority assistance</li>
+                    </ul>
+                </div>
+                
+                <div class="pricing-card">
+                    <h3>Workshops</h3>
+                    <div class="price">Inquire</div>
+                    <p class="price-note">Regular training sessions</p>
+                    <ul class="pricing-features">
+                        <li><i class="fas fa-check"></i> Regular workshops</li>
+                        <li><i class="fas fa-check"></i> Advanced training</li>
+                        <li><i class="fas fa-check"></i> Group sessions</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="additional-modules">
+                <h3>Additional Modules</h3>
+                <p>Point-of-Sale as well as customized modules for specific businesses.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Downloads Section -->
+    <section id="downloads" class="downloads">
+        <div class="container">
+            <h2 class="section-title">Downloads</h2>
+            <p class="downloads-subtitle">Get the latest files and updates for eZee Business Management Software</p>
+            
+            <div class="downloads-grid">
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fas fa-download"></i>
+                    </div>
+                    <h3>eZee Executable File</h3>
+                    <p>Main software installation file</p>
+                    <button class="btn btn-download" onclick="downloadFile('ezee-executable')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fas fa-arrow-up"></i>
+                    </div>
+                    <h3>2017 Upgrade</h3>
+                    <p>Latest software upgrade package</p>
+                    <button class="btn btn-download" onclick="downloadFile('2017-upgrade')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fas fa-table"></i>
+                    </div>
+                    <h3>Latest Tax Table</h3>
+                    <p>Updated tax calculation tables</p>
+                    <button class="btn btn-download" onclick="downloadFile('tax-table')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3>TeamViewer</h3>
+                    <p>Remote support software</p>
+                    <button class="btn btn-download" onclick="downloadFile('teamviewer')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+                
+                <div class="download-card">
+                    <div class="download-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>UltraViewer</h3>
+                    <p>Alternative remote support tool</p>
+                    <button class="btn btn-download" onclick="downloadFile('ultraviewer')">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </div>
+            </div>
+
+            <!-- Admin Upload Section (Hidden by default) -->
+            <div id="admin-section" class="admin-section" style="display: none;">
+                <h3>Admin File Upload</h3>
+                <div class="upload-area">
+                    <input type="file" id="file-upload" multiple>
+                    <button class="btn btn-primary" onclick="uploadFiles()">Upload Files</button>
+                </div>
+                <div id="upload-status"></div>
+            </div>
+            
+            <button id="admin-toggle" class="btn btn-secondary" onclick="toggleAdmin()">Admin Access</button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="contact-subtitle">Get in touch for further information or request a free demonstration</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">
+                        <img src="logo.svg" alt="eZee Logo" class="contact-logo">
+                    </div>
+                    <h3>Audrey</h3>
+                    <p><i class="fas fa-envelope"></i> audrey@ezee.co.za</p>
+                    <p><i class="fas fa-phone"></i> 082 820 2683</p>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <h3>Request a Free Demo</h3>
+                <form id="demo-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" placeholder="Tell us about your business needs" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Request Demo</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <img src="logo.svg" alt="eZee Logo" class="logo">
+                    <span class="logo-text">eZee.co.za</span>
+                </div>
+                <p>&copy; 2024 eZee Business Management Software. All rights reserved.</p>
+                <div class="designed-by">
+                    <span>Designed by</span>
+                    <div class="blue-mp-logo">
+                        <div class="blue-mp-icon">
+                            <div class="diamond-shape"></div>
+                            <div class="diamond-overlay"></div>
+                        </div>
+                        <span class="blue-mp-text"><span class="blue-text">BLUE</span> <span class="mp-text">mp</span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

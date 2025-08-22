@@ -1,0 +1,7 @@
+# This file ensures the downloads directory is tracked by git
+# Place your downloadable files in this directory:
+# - eZee-Setup.exe
+# - eZee-2017-Upgrade.exe  
+# - TaxTable-Latest.dat
+# - TeamViewer.exe
+# - UltraViewer.exe
